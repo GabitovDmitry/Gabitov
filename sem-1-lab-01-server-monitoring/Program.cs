@@ -21,6 +21,9 @@
             Console.Write("Максимум игроков: ");
             int maxPlayers = Convert.ToInt32(Console.ReadLine());
 
+            //Console.Write("Maximum players: ");
+            //int maxPlayers2 = Convert.ToInt32(Cыonsole.ReadLine());
+
             Console.Write("Игроков онлайн: ");
             int playersOnline = Convert.ToInt32(Console.ReadLine());
 
