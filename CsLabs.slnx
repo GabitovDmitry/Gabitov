@@ -8,4 +8,5 @@
   <Project Path="sem-1-lab-07-directory-tree/sem-1-lab-06-realtime-monitor.csproj" Id="171ac911-714a-453d-b2be-2cf338e8684c" />
   <Project Path="sem-1-lab-08-map-editor/sem-1-lab-08-map-editor.csproj" Id="7efb392c-d243-41ad-9e87-1b191aee4c37" />
   <Project Path="sem-1-lab-09-rpg-character/sem-1-lab-09-rpg-character.csproj" Id="9e65cc5a-f242-424d-b0ac-9133ef54eece" />
+  <Project Path="sem-1-lab-10-game-server/sem-1-lab-10-game-server.csproj" Id="8041c4e5-b7b5-45ac-beb9-8dad96c59192" />
 </Solution>
